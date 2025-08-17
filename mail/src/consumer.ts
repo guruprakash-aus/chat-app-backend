@@ -22,8 +22,6 @@ export const startSendOtpConsumer = async () => {
 
     console.log("✅ Mail Service consumer started, listening for otp emails");
 
-    console.log(`User: ${process.env.MAIL_USER}`);
-    console.log(`Password: ${process.env.MAIL_PASSWORD}`);
     channel.consume(queueName, async (msg) => {
       if (msg) {
         try {
